@@ -32,10 +32,28 @@ ln -s $(pwd)/hermes-skills/skills/* ~/.hermes/skills/
 | `vercel-neon-deploy` | Set up Neon PostgreSQL and deploy to Vercel |
 | `web-landing-adaptation` | Adapt HTML templates into branded landings |
 
+## ECC (adoptadas 2026-11-05)
+
+10 skills del repo [affaan-m/ECC](https://github.com/affaan-m/ECC) (MIT), elegidas por curaduría
+sobre las 314 que trae. Detalle, descartes y riesgos: [`ECC-NOTA.md`](ECC-NOTA.md).
+
+| Skill | Uso |
+|---|---|
+| `agent-architecture-audit` | Auditar un stack de agentes por capas |
+| `agent-runtime-gateway-smoke-test` | Verificar API local + túnel + callback |
+| `cost-aware-llm-pipeline` | Routing por complejidad, presupuesto, retry |
+| `hermes-imports` | Sanitizar workflows antes de publicarlos |
+| `iterative-retrieval` | Contexto de subagentes por pasadas |
+| `operator-approval-loop` | Aprobación humana de outbound con ledger |
+| `parallel-execution-optimizer` | Lanes paralelas con grafo de dependencias |
+| `prompt-caching-strategy` | Cache hit rate y costo de tokens |
+| `search-first` | Buscar antes de escribir |
+| `skill-host-compat` | Lint de skills al portarlas entre harnesses |
+
 ## Ecosystem
 
 These skills are part of the N3KOSAURIO ecosystem:
 
-- **Vault**: https://vault.mork.click — canonical source of truth (Obsidian)
+- **Vault**: clon canónico en la VM kumo (`/home/kumo/vault-onsidian`) · espejo https://github.com/N3KOSAURIO/obsidian-marketinghub (`vault.mork.click` se retiró el 2026-10-21)
 - **GitHub**: https://github.com/N3KOSAURIO
 - **Hermes Agent**: https://github.com/NousResearch/hermes-agent
